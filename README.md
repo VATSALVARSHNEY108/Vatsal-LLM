@@ -2,10 +2,6 @@
 
 A lightweight, high-performance large language model (LLM) chatbot built for conversational AI applications. This project demonstrates how to run, fine-tune, and interact with a 1.1B parameter model locally.
 
----
-
-## Creator
-![Vatsal Photo](vatsal_profile.jpg)
 
 ---
 
